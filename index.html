@@ -8,7 +8,12 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<script>if (location.search === '?go=1') location.replace('https://script.google.com/macros/s/AKfycbzSi8Jagt8_i9edfnGvfgJTinjh0_UTexOig0_MdWAASZ7Tihwi1O16KEAf2G0rPLYm/exec');</script>
+<script>
+  // Dibuka dari ikon (?go=1): langsung ke web app. Kunjungan pertama: hanya ganti alamat,
+  // supaya "Add to Home Screen" menyimpan alamat ?go=1.
+  if (location.search === '?go=1') location.replace('https://script.google.com/macros/s/AKfycbzSi8Jagt8_i9edfnGvfgJTinjh0_UTexOig0_MdWAASZ7Tihwi1O16KEAf2G0rPLYm/exec');
+  else history.replaceState(null, '', '?go=1');
+</script>
 <style>
   body { margin:0; font-family:-apple-system,Roboto,Arial,sans-serif; color:#1f1f47; text-align:center; padding:48px 24px; }
   img { width:96px; height:96px; border-radius:22px; }
