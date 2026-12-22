@@ -1,7 +1,7 @@
 {
   "id": "/murna-docs/",
-  "name": "Murna Docs",
-  "short_name": "Murna Docs",
+  "name": "Bill",
+  "short_name": "Bill",
   "start_url": "./?go=1",
   "scope": "./",
   "display": "standalone",
